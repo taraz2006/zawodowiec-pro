@@ -1,0 +1,14 @@
+[
+{
+"id": 1,
+"dzial": "Sieci Komputerowe",
+"pytanie": "Jak skonfigurować adres IP 192.168.1.10 z maską /24 w systemie Linux (Debian)?",
+"rozwiazanie": "KROK 1: Otwórz terminal jako administrator (root).\nKROK 2: Otwórz plik konfiguracyjny interfejsów wpisując: nano /etc/network/interfaces.\nKROK 3: Znajdź swój interfejs (np. eth0) i wpisz konfigurację statyczną:\niface eth0 inet static\naddress 192.168.1.10\nnetmask 255.255.255.0\nKROK 4: Zapisz plik (Ctrl+O) i zrestartuj usługę sieciową: systemctl restart networking."
+},
+{
+"id": 2,
+"dzial": "Bazy Danych",
+"pytanie": "Napisz zapytanie SQL, które wybierze imię i nazwisko z tabeli 'Pracownicy', gdzie pensja jest większa niż 5000.",
+"rozwiazanie": "KROK 1: Rozpocznij od klauzuli SELECT, wskazując kolumny do wyświetlenia: SELECT imie, nazwisko.\nKROK 2: Wskaż tabelę używając FROM: FROM Pracownicy.\nKROK 3: Dodaj warunek filtrujący w klauzuli WHERE: WHERE pensja > 5000;.\nPełne zapytanie: SELECT imie, nazwisko FROM Pracownicy WHERE pensja > 5000;"
+}
+]
